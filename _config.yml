@@ -124,3 +124,7 @@ deploy:
   extend_dirs:
   ignore_hidden: true # default is true
   ignore_pattern: regexp  # whatever file that matches the regexp will be ignored when deploying
+
+# Override theme avatar (old Mastodon server is gone)
+theme_config:
+  avatar: https://cdn.jsdelivr.net/npm/twemoji@11.3.0/2/svg/1f435.svg
